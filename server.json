@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.tempmailo/tempmailo",
+  "title": "TempMailo",
+  "description": "Temp mail for testing: create temporary inboxes, wait for an email and read its text and links.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tempmailo.co/mcp/",
+  "icons": [
+    {
+      "src": "https://cdn.tempmailo.co/logo/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tempmailo.co/mcp"
+    }
+  ]
+}
